@@ -90,25 +90,12 @@ a { color: var(--gold); text-decoration: none; }
 }
 
 
-.badge, .age-gate-kicker, .card-kicker, .demo-flag {
+.badge, .age-gate-kicker, .card-kicker {
   display: inline-block;
   color: var(--gold);
   letter-spacing: 0.12em;
   font-size: 0.82rem;
   font-weight: 500;
-}
-
-.demo-flag {
-  display: block;
-  text-align: center;
-  margin: 0 auto 1.5rem;
-  letter-spacing: 0.04em;
-  color: var(--gold-3);
-  background: rgba(232, 200, 114, 0.08);
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  padding: 0.4rem 1rem;
-  max-width: 36rem;
 }
 
 /* Buttons */
