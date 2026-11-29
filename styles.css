@@ -1012,12 +1012,8 @@ body.success-open .line-float { display: none; }
 
 /* 推薦碼 */
 .promo-banner-referral {
-  display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
   margin-top: -0.8rem;
 }
-.promo-banner-referral span + span { font-weight: 600; font-size: 0.92rem; }
 .referral-group #referral-code { text-transform: uppercase; letter-spacing: 0.12em; }
 .referral-status {
   margin-top: 0.4rem;
