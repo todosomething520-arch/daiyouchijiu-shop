@@ -18,7 +18,6 @@ const LINE_OA_ID = "@997baoaw"; // 官方帳號 ID（可搜尋）
 const ORDER_API = "/api/order";
 const REFERRAL_CHECK_API = "/api/referral/check";
 const REFERRAL_CODE_RE = /^[A-HJ-NP-Z2-9]{6}$/; // 6 碼，不含 0 O 1 I
-const REBATE_NOTE = "回饋金僅可作為購物金，不可兌換現金，請洽 LINE 客服折抵。";
 
 const PLANS = [
   { id: "p1", name: "1錠體驗", tablets: 1, price: 250, desc: "嘗鮮入門", unit: 250 },
@@ -997,7 +996,7 @@ function showSuccess(order, opts) {
       msgs.push("此手機已綁定其他推薦碼（推薦碼不可更換），本單沿用原推薦碼。");
     }
     if (!order.myReferralCode && (order.referralConfirmed || order.referralPending)) {
-      msgs.push("你的專屬推薦碼將由 LINE 客服提供。分享你的推薦碼，朋友每次購買你都可得實付 10% 回饋金。" + REBATE_NOTE);
+      msgs.push("你的專屬推薦碼將由 LINE 客服提供。朋友輸入推薦碼享 9 折，之後回購也都 9 折。");
     }
     refPending.textContent = msgs.join(" ");
     refPending.hidden = !msgs.length;
